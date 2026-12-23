@@ -20,7 +20,7 @@ Aplikasi kalender dan jadwal shift **4G3S (Grup A, B, C, D)** berbasis Android y
 ## Cara Download & Install
 
 1. Buka halaman **[Releases](../../releases)** di sebelah kanan repository ini.
-2. Pilih versi terbaru (**v1.1**).
+2. Pilih versi terbaru (**v1.3**).
 3. Unduh file **`Jadwal-Shift-4G3S.apk`**.
 4. Buka file APK yang sudah diunduh di HP Android Anda.
 5. Jika muncul peringatan keamanan, pilih **Izinkan dari sumber ini (Allow from this source)**, lalu klik **Install**.
@@ -33,8 +33,8 @@ Aplikasi kalender dan jadwal shift **4G3S (Grup A, B, C, D)** berbasis Android y
 2. Beri nama repository, misalnya: `jadwal-shift-4g3s` → klik **Create repository**.
 3. Di halaman repository, klik **Releases** (di sidebar kanan) → **Create a new release**.
 4. Isi:
-   * **Tag version:** `v1.1`
-   * **Release title:** `Jadwal Shift 4G3S v1.1`
+   * **Tag version:** `v1.3`
+   * **Release title:** `Jadwal Shift 4G3S v1.3`
    * **Description:** *(misal: Tampilan fullscreen edge-to-edge, update kalender & sinkronisasi SKB 3 Menteri)*
 5. Pada bagian **Attach binaries by dropping them here**, seret/upload file **`Jadwal Shift 4G3S.apk`**.
 6. Klik **Publish release**.
